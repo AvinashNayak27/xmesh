@@ -1,0 +1,40 @@
+{
+  "name": "xmesh",
+  "version": "0.1.0",
+  "private": true,
+  "description": "xMesh - Pay, prove, and verify — through one unified mesh",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@coinbase/cdp-core": "^0.0.60",
+    "@coinbase/cdp-hooks": "^0.0.60",
+    "@coinbase/cdp-react": "^0.0.60",
+    "@coinbase/x402": "^0.7.1",
+    "@modelcontextprotocol/sdk": "^1.21.0",
+    "@reclaimprotocol/js-sdk": "^4.5.2",
+    "@solana/web3.js": "^1.98.4",
+    "@types/qrcode": "^1.5.6",
+    "next": "16.0.1",
+    "openai": "^6.7.0",
+    "qrcode": "^1.5.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-markdown": "^10.1.0",
+    "x402-fetch": "^0.7.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
